@@ -59,8 +59,8 @@ function App() {
           <Route path="/" element={<Home user={user} />} />
           <Route path="/about" element={<About user={user} />} />
           <Route path="/pricing" element={<Pricing user={user} />} />
-          <Route path="/register" element={user ? <Navigate to="/dashboard" /> : <Register setUser={setUser} />} />
-          <Route path="/login" element={user ? <Navigate to="/dashboard" /> : <Login setUser={setUser} />} />
+          <Route path="/register" element={user ? <Navigate to={user.is_admin ? "/admin" : "/dashboard"} /> : <Register setUser={setUser} />} />
+          <Route path="/login" element={user ? <Navigate to={user.is_admin ? "/admin" : "/dashboard"} /> : <Login setUser={setUser} />} />
           <Route path="/dashboard" element={<ProtectedRoute><UserDashboard user={user} setUser={setUser} /></ProtectedRoute>} />
           <Route path="/admin" element={<ProtectedRoute adminOnly={true}><AdminDashboard user={user} setUser={setUser} /></ProtectedRoute>} />
           <Route path="/terms" element={<Terms user={user} />} />
