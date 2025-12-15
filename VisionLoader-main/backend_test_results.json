@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "total_tests": 19,
+    "passed_tests": 18,
+    "failed_tests": 1,
+    "success_rate": 94.7
+  },
+  "test_results": [
+    {
+      "test": "User Registration",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.316590"
+    },
+    {
+      "test": "Admin Login",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.618898"
+    },
+    {
+      "test": "Get Current User",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.696722"
+    },
+    {
+      "test": "Get Available Keys Count",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.732115"
+    },
+    {
+      "test": "Available Keys Format",
+      "status": "PASS",
+      "details": "DAY: 0, WEEK: 0",
+      "timestamp": "2025-12-15T05:08:20.732755"
+    },
+    {
+      "test": "Admin Key Upload (Day Keys)",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.818877"
+    },
+    {
+      "test": "Admin Key Upload (Week Keys)",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.862672"
+    },
+    {
+      "test": "Admin Get All Keys",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.900058"
+    },
+    {
+      "test": "Admin Statistics",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:20.978496"
+    },
+    {
+      "test": "Admin Stats Format",
+      "status": "PASS",
+      "details": "All required fields present",
+      "timestamp": "2025-12-15T05:08:20.979148"
+    },
+    {
+      "test": "Admin Get All Orders",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:21.013863"
+    },
+    {
+      "test": "Admin Get All Users",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:21.088766"
+    },
+    {
+      "test": "Create Order (Day Key)",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:21.719443"
+    },
+    {
+      "test": "Order Creation Details",
+      "status": "PASS",
+      "details": "Order ID: 1b9ec3d6...",
+      "timestamp": "2025-12-15T05:08:21.720070"
+    },
+    {
+      "test": "Verify Order Status",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:22.199671"
+    },
+    {
+      "test": "User Dashboard",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-15T05:08:22.240529"
+    },
+    {
+      "test": "Dashboard Format",
+      "status": "PASS",
+      "details": "Purchases count: 1",
+      "timestamp": "2025-12-15T05:08:22.241138"
+    },
+    {
+      "test": "Invalid Login Credentials",
+      "status": "PASS",
+      "details": "Status: 401",
+      "timestamp": "2025-12-15T05:08:22.274110"
+    },
+    {
+      "test": "Unauthorized Admin Access",
+      "status": "FAIL",
+      "details": "Expected 401, got 403 - Not authenticated",
+      "timestamp": "2025-12-15T05:08:22.306197"
+    }
+  ],
+  "timestamp": "2025-12-15T05:08:22.307185"
+}

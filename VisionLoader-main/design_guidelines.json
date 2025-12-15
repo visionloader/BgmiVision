@@ -1,0 +1,130 @@
+{
+  "identity": {
+    "name": "E1 - The Anti-AI Designer",
+    "mission": "Create a 'Cyber-Noir Luxury' aesthetic that feels like a high-end digital vault. Avoid generic SaaS tropes.",
+    "archetype": "ARCHETYPE 2: ELECTRIC & NEON (The Obsidian Vault)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Clash Display, sans-serif",
+      "cdn": "https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap",
+      "usage": "Use for all H1-H3. Letter-spacing: tight. Weight: 600 or 700.",
+      "fallback": "Syne, sans-serif"
+    },
+    "body": {
+      "family": "Outfit, sans-serif",
+      "cdn": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap",
+      "usage": "Use for paragraphs, UI elements, and data. Clean, geometric, legible.",
+      "fallback": "Manrope, sans-serif"
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "cdn": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap",
+      "usage": "Use for API keys, code snippets, and technical data."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#0A0A0A",
+      "surface_highlight": "#121212",
+      "primary": "#7C3AED",
+      "primary_glow": "#D946EF",
+      "secondary": "#06B6D4",
+      "text_main": "#EDEDED",
+      "text_muted": "#A1A1AA",
+      "border_subtle": "rgba(255, 255, 255, 0.08)",
+      "border_glow": "rgba(124, 58, 237, 0.5)"
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "obsidian": "#050505",
+        "charcoal": "#0A0A0A",
+        "neon-purple": "#7C3AED",
+        "neon-pink": "#D946EF",
+        "neon-cyan": "#06B6D4"
+      },
+      "backgroundImage": {
+        "cyber-gradient": "linear-gradient(to right, #7C3AED, #D946EF)",
+        "glass-gradient": "linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)"
+      }
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "default": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl",
+      "heavy": "bg-black/80 backdrop-blur-2xl border border-white/5",
+      "hover": "hover:bg-white/5 transition-all duration-300"
+    },
+    "shadows": {
+      "neon": "0 0 20px rgba(124, 58, 237, 0.3)",
+      "glow_text": "0 0 10px rgba(255, 255, 255, 0.5)"
+    },
+    "borders": {
+      "tracing_beam": "Use a moving gradient border for pricing cards.",
+      "subtle": "border border-white/10"
+    }
+  },
+  "layout": {
+    "marketing": {
+      "grid": "The Tetris Grid (Mode A)",
+      "spacing": "Generous (p-12 to p-24). Use negative space to create tension.",
+      "alignment": "Asymmetrical. Do not center everything."
+    },
+    "dashboard": {
+      "grid": "The Control Room (Mode B)",
+      "spacing": "Tight (gap-4). Dense information density.",
+      "structure": "Sidebar (fixed) + Topbar (glass) + Main Content (scrollable)."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-cyber-gradient text-white font-bold rounded-none skew-x-[-10deg] hover:skew-x-0 transition-transform",
+      "secondary": "border border-white/20 text-white hover:bg-white/10 rounded-none"
+    },
+    "cards": {
+      "style": "Glassmorphic. No solid backgrounds. 1px border. Sharp corners or minimal radius (rounded-md).",
+      "interaction": "Hover: Border color changes to Neon Purple. Slight lift."
+    },
+    "inputs": {
+      "style": "bg-white/5 border-b-2 border-white/20 focus:border-neon-purple outline-none rounded-t-md px-4 py-3 text-white placeholder:text-white/30"
+    },
+    "navigation": {
+      "style": "Floating glass pill or fixed sidebar with glowing active states."
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1535391879778-3bae11d29a24?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBjaXR5JTIwbmlnaHQlMjBza3lsaW5lJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NjU3NzQ2OTR8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Cyberpunk City Night - The Digital Realm",
+      "usage": "Hero section background with heavy dark overlay (bg-black/80)."
+    },
+    "auth_bg": {
+      "url": "https://images.unsplash.com/photo-1561344640-2453889cde5b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjBjaXR5JTIwbmlnaHQlMjBza3lsaW5lJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NjU3NzQ2OTR8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Architectural Structure - The Vault",
+      "usage": "Split screen background for Login/Register pages."
+    },
+    "trust_badge": {
+      "url": "https://images.unsplash.com/photo-1707564122238-7f16b38338db?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBzZWN1cml0eSUyMGxvY2slMjBnbG93aW5nJTIwbmVvbnxlbnwwfHx8fDE3NjU3NzQ2OTN8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Secure Light - Trust Indicator",
+      "usage": "Small thumbnail in 'Security' section."
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "entrance": "Staggered fade-in-up for grid items.",
+    "hover": "Scale 1.02 + Glow intensity increase.",
+    "page_transition": "Fade out (opacity 0) -> Slide in from bottom (y: 20)."
+  },
+  "universal_guidelines": [
+    "DO NOT use 'Inter' font. Use 'Clash Display' for headers.",
+    "DO NOT use solid white backgrounds. Always use dark mode.",
+    "DO NOT center text by default. Use asymmetrical layouts.",
+    "Ensure all interactive elements have 'data-testid'.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Avoid gradients on text unless it's a very large headline.",
+    "Input fields must have high contrast borders."
+  ],
+  "instructions_to_main_agent": "You are building a 'Digital Key Selling System'. It must feel like a hacker's premium tool or a high-end crypto vault. Use the provided colors and fonts strictly. Implement the 'Tetris Grid' for the landing page and 'Control Room Grid' for the dashboard. Use the provided image URLs for backgrounds. Ensure the 'Buy' flow is frictionless but visually impressive."
+}
